@@ -1,6 +1,6 @@
 ---
 name: social-posting
-description: Draft, schedule, publish and review social media posts with the Minopa MCP server. Use when the user asks to post, schedule or plan content on Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest or YouTube, to upload media for a post, or to see how posts performed.
+description: Draft, schedule, publish and review social media posts with the Minopa MCP server. Use when the user asks to post, schedule or plan content on Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest, YouTube or Telegram, to upload media for a post, or to see how posts performed.
 ---
 
 # Posting to social media with Minopa
@@ -23,7 +23,7 @@ Minopa works on one workspace: the one the user picked when they signed in. All 
    - Send a unique `idempotencyKey` per intended post, so a retry never posts twice.
 5. Publishing runs in the background. Call `get_post` until the status is `published` or `rejected`; for a rejected post, tell the user the `statusReason`.
 
-Pinterest posts need a board: get a `boardId` from `list_pinterest_boards` (and a section from `list_pinterest_board_sections` if needed). YouTube posts need a video; a playlist comes from `list_youtube_playlists` and a category from `list_youtube_categories`.
+Pinterest posts need a board: get a `boardId` from `list_pinterest_boards` (and a section from `list_pinterest_board_sections` if needed). YouTube posts need a video; a playlist comes from `list_youtube_playlists` and a category from `list_youtube_categories`. Telegram posts are `TEXT` (up to 4096 characters) or `MEDIA` (1 photo or video, or a 2–10 item album, caption up to 1024); optional link buttons, silent sending and pinning.
 
 ## Change, publish or delete a post
 
