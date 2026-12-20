@@ -4,7 +4,7 @@ Listed on [Glama](https://glama.ai/mcp/connectors/com.minopa/mcp).
 
 Draft, schedule and publish social media posts from Claude, ChatGPT, Cursor, VS Code or any MCP client. Minopa connects to Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest, YouTube and Telegram, so you can ask your assistant to write a post, schedule it for next week, check why a post was rejected, or see which posts did best.
 
-This repository holds the connection details for the hosted Minopa MCP server and a Claude plugin with a skill that teaches Claude the posting flow. The server itself runs at Minopa; there is nothing to install or run locally.
+This repository holds the connection details for the hosted Minopa MCP server and a Claude plugin with a skill that teaches Claude the posting flow. The server itself runs at Minopa, so nothing runs on your computer.
 
 - **Endpoint:** `https://mcp.minopa.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with dynamic client registration and PKCE. You sign in with your Minopa account and pick one workspace; the assistant only sees that workspace.
@@ -13,15 +13,15 @@ This repository holds the connection details for the hosted Minopa MCP server an
 
 ## Connect
 
-Minopa is a hosted remote MCP server, so there is nothing to install. Add a remote MCP server named `minopa` with the endpoint above in any client that supports remote servers; the client then opens the Minopa sign-in page.
+Minopa is a hosted remote MCP server. Add a remote MCP server named `minopa` with the endpoint above in any client that supports remote servers; the client then opens the Minopa sign-in page.
 
 - **Claude (claude.ai, Desktop, mobile):** Minopa is in the Claude connector directory. Open **Settings → Connectors**, search for **Minopa** and click **Connect**.
-- **Claude Code:** add this repository as a plugin marketplace and install the Minopa plugin, which brings the server and the posting skill. Then sign in to Minopa when Claude Code asks.
-- **Cursor and VS Code:** use the **Add to Cursor** or **Install in VS Code** button on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup).
+- **Claude Code:** the Minopa plugin in this repository brings the server and the posting skill. Sign in to Minopa when Claude Code asks.
+- **Cursor and VS Code:** use the one-click buttons on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#connect).
 - **ChatGPT:** in ChatGPT's connector settings, turn on developer mode and create a connector with the endpoint above.
 - **n8n, scripts and other clients:** clients without OAuth can use a Minopa API key (create one in Minopa under **Settings → API keys**). The REST API is documented at [developers.minopa.com](https://developers.minopa.com).
 
-Step-by-step setup for each client is on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup).
+Step-by-step guides for each client are on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#connect).
 
 ## What you can ask
 
