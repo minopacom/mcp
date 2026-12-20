@@ -1,6 +1,6 @@
 # Minopa MCP server
 
-[![Minopa MCP connector](https://glama.ai/mcp/connectors/com.minopa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.minopa/mcp)
+Listed on [Glama](https://glama.ai/mcp/connectors/com.minopa/mcp).
 
 Draft, schedule and publish social media posts from Claude, ChatGPT, Cursor, VS Code or any MCP client. Minopa connects to Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest, YouTube and Telegram, so you can ask your assistant to write a post, schedule it for next week, check why a post was rejected, or see which posts did best.
 
