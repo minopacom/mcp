@@ -13,58 +13,15 @@ This repository holds the connection details for the hosted Minopa MCP server an
 
 ## Connect
 
-### Claude (claude.ai, Desktop, mobile)
+Minopa is a hosted remote MCP server, so there is nothing to install. Add a remote MCP server named `minopa` with the endpoint above in any client that supports remote servers; the client then opens the Minopa sign-in page.
 
-Minopa is in the Claude connector directory: open **Settings → Connectors**, search for **Minopa** and click **Connect**. You can also add it as a custom connector with the endpoint above.
+- **Claude (claude.ai, Desktop, mobile):** Minopa is in the Claude connector directory. Open **Settings → Connectors**, search for **Minopa** and click **Connect**.
+- **Claude Code:** add this repository as a plugin marketplace and install the Minopa plugin, which brings the server and the posting skill. Then sign in to Minopa when Claude Code asks.
+- **Cursor and VS Code:** use the **Add to Cursor** or **Install in VS Code** button on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup).
+- **ChatGPT:** in ChatGPT's connector settings, turn on developer mode and create a connector with the endpoint above.
+- **n8n, scripts and other clients:** clients without OAuth can use a Minopa API key (create one in Minopa under **Settings → API keys**). The REST API is documented at [developers.minopa.com](https://developers.minopa.com).
 
-### Claude Code
-
-Install the plugin from this repository, which adds the MCP server and the posting skill:
-
-```
-/plugin marketplace add minopacom/mcp
-/plugin install minopa@minopa
-```
-
-Or add only the server:
-
-```
-claude mcp add --transport http minopa https://mcp.minopa.com/mcp
-```
-
-Then run `/mcp`, select **minopa** and choose **Authenticate**.
-
-### Cursor
-
-Use the **Add to Cursor** button on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup), or add this to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "minopa": { "url": "https://mcp.minopa.com/mcp" }
-  }
-}
-```
-
-### VS Code
-
-Use the **Install in VS Code** button on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup), or add this to `.vscode/mcp.json`:
-
-```json
-{
-  "servers": {
-    "minopa": { "type": "http", "url": "https://mcp.minopa.com/mcp" }
-  }
-}
-```
-
-### ChatGPT
-
-In ChatGPT, open **Settings → Apps & Connectors → Advanced**, turn on developer mode, then create a connector with the endpoint above.
-
-### n8n, scripts and other clients
-
-Clients without OAuth can send an API key instead: create one in Minopa under **Settings → API keys** and send it as `Authorization: Bearer <key>`. The REST API is documented at [developers.minopa.com](https://developers.minopa.com).
+Step-by-step setup for each client is on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#setup).
 
 ## What you can ask
 
@@ -80,7 +37,7 @@ The server exposes tools for the workspace (usage and AI credits), connected acc
 
 ## What this plugin does and sends
 
-- The plugin contains no code. It adds one remote MCP server (`https://mcp.minopa.com/mcp`) and one skill (`skills/social-posting/SKILL.md`), which is plain instructions for Claude.
+- The plugin contains no code. It adds one remote MCP server (`https://mcp.minopa.com/mcp`) and one social posting skill, which is plain instructions for Claude.
 - When you use a tool, your request goes to Minopa's server, which acts on your Minopa workspace and, when you publish, sends the post to the social network through that network's official API, using the account you connected in Minopa.
 - Minopa's [privacy policy](https://minopa.com/en/privacy) and [terms](https://minopa.com/en/terms) apply. Questions: [info@minopa.com](mailto:info@minopa.com) or [minopa.com/en/contact](https://minopa.com/en/contact).
 
