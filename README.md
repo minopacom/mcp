@@ -19,7 +19,7 @@ Minopa is a hosted remote MCP server. Add a remote MCP server named `minopa` wit
 - **Claude Code:** the Minopa plugin in this repository brings the server and the posting skill. Sign in to Minopa when Claude Code asks.
 - **Cursor and VS Code:** use the one-click buttons on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#connect).
 - **ChatGPT:** in ChatGPT's connector settings, turn on developer mode and create a connector with the endpoint above.
-- **n8n, scripts and other clients:** clients without OAuth can use a Minopa API key (create one in Minopa under **Settings → API keys**). The REST API is documented at [developers.minopa.com](https://developers.minopa.com).
+- **n8n, scripts and other clients:** see the REST API docs at [developers.minopa.com](https://developers.minopa.com).
 
 Step-by-step guides for each client are on [minopa.com/en/mcp](https://minopa.com/en/mcp?utm_source=mcp-github&utm_medium=readme#connect).
 
@@ -43,7 +43,7 @@ The server exposes tools for the workspace (usage and AI credits), connected acc
 
 ## Registry
 
-Published in the official MCP Registry as `com.minopa/mcp` ([server.json](server.json)).
+Published in the official MCP Registry as `com.minopa/mcp`.
 
 ## License
 
